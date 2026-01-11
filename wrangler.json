@@ -1,0 +1,27 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "019bae41-f8c5-7ce0-bf82-c32b641b5082",
+  "main": "./src/worker/index.ts",
+  "compatibility_date": "2025-06-17",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": {
+    "enabled": true
+  },
+  "upload_source_maps": true,
+  "assets": {
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "019bae41-f8c5-7ce0-bf82-c32b641b5082",
+      "database_id": "019bae41-f8c5-7ce0-bf82-c32b641b5082"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "R2_BUCKET",
+      "bucket_name": "019bae41-f8c5-7ce0-bf82-c32b641b5082"
+    }
+  ]
+}
